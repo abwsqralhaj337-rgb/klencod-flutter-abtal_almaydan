@@ -1,0 +1,24 @@
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  cupertino_icons: ^1.0.8
+
+  # مؤثرات وحركة
+  flame: ^1.22.0
+
+  # تصميم ثلاثي الأبعاد لاحقاً
+  model_viewer_plus: ^1.9.3
+
+  # حفظ بيانات اللاعب
+  shared_preferences: ^2.3.2
+
+  # الاتصال بالإنترنت
+  http: ^1.2.2
+
+  # الصور
+  cached_network_image: ^3.4.1
+
+  # الأصوات
+  audioplayers: ^6.1.0
